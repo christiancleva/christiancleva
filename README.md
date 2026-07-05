@@ -4,6 +4,13 @@ I am a **Systems Administrator & Managed Service Provider (MSP)** dedicated to d
 
 ---
 
+## 💼 IT Management & Governance Focus
+Beyond hands-on implementation, I focus on alignment with business strategy, cost optimization (OpEx/CapEx), and team workflow efficiency. 
+• Strategic Alignment: Transforming complex IT environments into standardized, document-driven infrastructures.
+• Vendor & Service Management: Designing SLA-driven environments and maintaining business continuity across hybrid infrastructures.
+
+---
+
 ## 🔒 Cybersecurity & Compliance Focus
 I specialize in hardening infrastructures and implementing open-source Security Operations Centers (SOC). My technical frameworks and baselines are aligned with international standards:
 *   **Compliance Frameworks:** NIS2, GDPR, NIST CSF 2.0, and CIS Benchmarks.
@@ -11,10 +18,11 @@ I specialize in hardening infrastructures and implementing open-source Security 
 
 ---
 
-## 🛠️ Tech Stack & Ecosystem
+## 🛠️ Enterprise Stack & Ecosystem
 
 | Category | Technologies & Tools |
 | :--- | :--- |
+| **Governance & Docs** | Obsidian Knowledge Management, ITIL-aligned workflows, Project Tracking |
 | **Security & Monitoring** | Wazuh (SIEM), Zabbix, Kali Linux, OpenVAS |
 | **Automation & GitOps** | Ansible, Git, Linux Scripting and Windows scripting |
 | **Virtualization** | Proxmox VE, VMWare, Docker Engine |
@@ -25,6 +33,7 @@ I specialize in hardening infrastructures and implementing open-source Security 
 
 ## 🚀 Current Projects & Repositories
 *   **[sysadmin-security-baselines](./sysadmin-security-baselines):** A public, structured repository hosting security hardening playbooks, Ansible roles, and configuration templates designed to be *audit-ready* for modern compliance standards.
+*   •*IT Governance Vault (Obsidian Showcase):** Developing public templates for IT Manager playbooks, including Vendor Assessments, Change Management logs, and Disaster Recovery procedures.
 *   **Infrastructure Automation:** Developing automated deployment scripts to streamline secure remote node environments and business continuity solutions.
 
 ---
