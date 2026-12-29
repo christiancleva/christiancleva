@@ -32,10 +32,10 @@ I specialize in hardening infrastructures and implementing open-source Security 
 ---
 
 ## 🚀 Current Projects & Repositories
-*   **[sysadmin-security-baselines](./sysadmin-security-baselines):** A public, structured repository hosting security hardening playbooks, Ansible roles, and configuration templates designed to be *audit-ready* for modern compliance standards.
+*   **[sysadmin-security-baselines](https://github.com/christiancleva/sysadmin-security-baselines):** A public, structured repository hosting security hardening playbooks, Ansible roles, and configuration templates designed to be *audit-ready* for modern compliance standards.
 *   •*IT Governance Vault (Obsidian Showcase):** Developing public templates for IT Manager playbooks, including Vendor Assessments, Change Management logs, and Disaster Recovery procedures.
 *   **Infrastructure Automation:** Developing automated deployment scripts to streamline secure remote node environments and business continuity solutions.
-*   **[ISO27001-open-toolkit](./ISO27001-open-toolkit):** Compliance-as-Code ISMS toolkit for ISO/IEC 27001:2022 (Amd 1:2024) & Italian NIS2 (D.Lgs. 138/2024 / ACN). Includes 93-control SoA, policies, SOPs, CSV registers & open-source technical guides.
+*   **[ISO27001-open-toolkit](https://github.com/christiancleva/ISO27001-open-toolkit):** Compliance-as-Code ISMS toolkit for ISO/IEC 27001:2022 (Amd 1:2024) & Italian NIS2 (D.Lgs. 138/2024 / ACN). Includes 93-control SoA, policies, SOPs, CSV registers & open-source technical guides.
 ---
 
 ## 🤝 Connect with Me
