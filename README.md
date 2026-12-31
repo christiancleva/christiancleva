@@ -1,46 +1,44 @@
-# Hi there, I'm Christian Cleva 👋
+# Hi, I'm Christian Cleva 👋
 
-I am a **Systems Administrator & Managed Service Provider (MSP)** dedicated to designing, securing, and automating resilient IT infrastructures. My work bridges the gap between complex technical implementation and rigorous security compliance.
-
----
-
-## 💼 IT Management & Governance Focus
-Beyond hands-on implementation, I focus on alignment with business strategy, cost optimization (OpEx/CapEx), and team workflow efficiency. 
-• Strategic Alignment: Transforming complex IT environments into standardized, document-driven infrastructures.
-• Vendor & Service Management: Designing SLA-driven environments and maintaining business continuity across hybrid infrastructures.
+**Systems Administrator & Managed Service Provider (MSP)** designing, hardening, and automating resilient hybrid IT infrastructures.  
+I bridge the gap between **executive governance & regulatory compliance** (ISO/IEC 27001, NIS2) and **hands-on technical execution**.
 
 ---
 
-## 🔒 Cybersecurity & Compliance Focus
-I specialize in hardening infrastructures and implementing open-source Security Operations Centers (SOC). My technical frameworks and baselines are aligned with international standards:
-*   **Compliance Frameworks:** NIS2, GDPR, NIST CSF 2.0, and CIS Benchmarks.
-*   **Certifications:** Fully Zyxel Certified | Currently pursuing CompTIA Security+ and advanced ethical hacking credentials.
+## 🚀 Featured Open-Source Compliance & Hardening Suite
+
+I maintain a **two-repository open-source ecosystem** built for Italian/EU SMEs — separating **Governance & Audit** from **Day-to-Day System Hardening**:
+
+| Repository | Audience | Focus |
+| :--- | :--- | :--- |
+| **[`ISO27001-open-toolkit`](https://github.com/christiancleva/ISO27001-open-toolkit)** `v1.2.0` | **CISO · Management · Auditors** | **Compliance-as-Code ISMS** for **ISO/IEC 27001:2022 (Amd 1:2024)** & **Italian NIS2** (D.Lgs. 138/2024, ACN Det. 379907/2025 & 314287/2026). Lean "6+1" policy suite, SOPs, 93-control SoA, CSV registers, and MIT-licensed read-only audit snippets (Wazuh, Zabbix, Ansible, PowerShell, Bash). |
+| **[`sysadmin-hardening-playbooks`](https://github.com/christiancleva/sysadmin-hardening-playbooks)** `v1.1.0` | **System Administrators (AdS)** | **37 operational, audit-ready hardening playbooks** across **8 domains** (Proxmox VE/PBS, Linux, NAS/SAN, Windows Server/11, AD/Samba, SQL/PostgreSQL, Docker, Nginx, pfSense/OPNsense, Wazuh, Zabbix, OpenVAS, M365) with copy-pasteable configs, verification commands, rollback steps & CI linting. |
 
 ---
 
-## 🛠️ Enterprise Stack & Ecosystem
+## 🔒 Cybersecurity, Governance & IT Management
 
-| Category | Technologies & Tools |
+* **Compliance & Risk Engineering:** Translating **ISO/IEC 27001:2022**, **NIS2 (D.Lgs. 138/2024 / ACN)**, **GDPR**, **NIST CSF 2.0**, and **CIS Controls v8.1** into verifiable, low-overhead technical controls.
+* **Open-Source SOC & Resilience:** Designing zero-license-cost monitoring, immutable backup architectures (`3-2-1-1-0`), and SLA-driven continuity plans for hybrid infrastructures.
+* **IT Strategy & MSP Operations:** Aligning infrastructure decisions with business goals, **OpEx/CapEx** optimization, vendor governance, and standardized documentation-as-code workflows.
+* **Credentials & Continuous Learning:** **Zyxel Certified** · Currently pursuing **CompTIA Security+** and offensive/defensive security certifications.
+
+---
+
+## 🛠️ Core Stack & Ecosystem
+
+| Domain | Technologies & Tools |
 | :--- | :--- |
-| **Governance & Docs** | Obsidian Knowledge Management, ITIL-aligned workflows, Project Tracking |
-| **Security & Monitoring** | Wazuh (SIEM), Zabbix, Kali Linux, OpenVAS |
-| **Automation & GitOps** | Ansible, Git, Linux Scripting and Windows scripting |
-| **Virtualization** | Proxmox VE, VMWare, Docker Engine |
-| **Cloud** | Azure, OVHcloud Public Cloud, OpenStack Ecosystem, S3-Compatible Object Storage |
-| **Networking & Infrastructure** | Zyxel Ecosystem, Ubiquiti, HPE, Fortinet |
+| **Security, SIEM & Monitoring** | Wazuh (SIEM/XDR/FIM), Zabbix, Greenbone / OpenVAS, Suricata, CrowdSec |
+| **Virtualization, Backup & Containers** | Proxmox VE, Proxmox Backup Server (PBS), VMware, Veeam B&R / M365, Docker Engine |
+| **Networking & Perimeter** | pfSense / OPNsense, Fortinet, Zyxel, Ubiquiti, HPE, OpenVPN, WireGuard |
+| **Cloud & Identity** | Microsoft 365 / Entra ID, Active Directory, Samba AD DC, Azure, OVHcloud, OpenStack, S3 Object Storage |
+| **Automation & Documentation-as-Code** | Ansible, Git / GitHub Actions, Bash, PowerShell, Obsidian (Markdown / YAML / CSV) |
 
 ---
 
-## 🚀 Current Projects & Repositories
-*   **[sysadmin-security-baselines](https://github.com/christiancleva/sysadmin-security-baselines):** A public, structured repository hosting security hardening playbooks, Ansible roles, and configuration templates designed to be *audit-ready* for modern compliance standards.
-*   •*IT Governance Vault (Obsidian Showcase):** Developing public templates for IT Manager playbooks, including Vendor Assessments, Change Management logs, and Disaster Recovery procedures.
-*   **Infrastructure Automation:** Developing automated deployment scripts to streamline secure remote node environments and business continuity solutions.
-*   **[ISO27001-open-toolkit](https://github.com/christiancleva/ISO27001-open-toolkit):** Compliance-as-Code ISMS toolkit for ISO/IEC 27001:2022 (Amd 1:2024) & Italian NIS2 (D.Lgs. 138/2024 / ACN). Includes 93-control SoA, policies, SOPs, CSV registers & open-source technical guides.
----
+## 🤝 Approach & Goals
 
-## 🤝 Connect with Me
-*   **Professional Approach:** I work closely with business owners and infrastructure managers to translate rigid regulatory requirements into proactive, strategic business protection plans.
-*   **GitHub Goals:** Contributing to the open-source sysadmin community by sharing reliable, standardized security baselines.
+I partner with business owners, IT managers, and fellow sysadmins to turn regulatory pressure into practical, resilient infrastructure security—sharing open, standardized, and audit-ready baselines with the community.
 
----
-*“Securing infrastructures to protect business continuity.”*
+> *“Securing infrastructures to protect business continuity.”*
